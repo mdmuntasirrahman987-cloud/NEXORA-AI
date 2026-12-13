@@ -1,0 +1,6 @@
+{
+  "name": "Nexora AI",
+  "description": "Multimodal, multi-provider AI assistant and autonomous agent platform with Gemini, specialized labs, and synchronized cloud workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

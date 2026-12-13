@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nexora AI</string>
+    <string name="tagline">One AI. Multiple Minds. Unlimited Possibilities.</string>
+    <string name="ai_avatar_desc">Nexora AI assistant avatar</string>
+    <string name="hero_banner_desc">Nexora AI futuristic neural interface banner</string>
+    <string name="sign_in_google">Continue with Google</string>
+    <string name="new_chat">New conversation</string>
+    <string name="composer_placeholder">Ask Nexora anything, attach docs, or route an agent…</string>
+    <string name="attach_image">Attach image</string>
+    <string name="attach_file">Attach document</string>
+    <string name="voice_input">Voice input</string>
+    <string name="stop_generation">Stop generation</string>
+    <string name="send_message">Send message</string>
+    <string name="search_chats">Search conversation history</string>
+</resources>
